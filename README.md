@@ -46,9 +46,6 @@ requested) • every fact meant to carry a source and last-verified date.
 ## Status
 Prototype / work in progress. Data must be verified before any real use.
 
-## Run locally
-Double-click `start_onedesk.bat` or run `python run.py`, then open
-http://127.0.0.1:5000 (press Ctrl+C to stop).
 
 ## Disclaimer
 Independent project. Not a government site. Not legal advice.
