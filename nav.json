@@ -1,0 +1,276 @@
+{
+  "groups": [
+    {
+      "id": "security",
+      "label_key": "nav.group.security",
+      "show_in_header": true,
+      "items": [
+        {"module": "helplines"},
+        {"module": "women_safety"}
+      ]
+    },
+    {
+      "id": "rights",
+      "label_key": "nav.group.rights",
+      "show_in_header": true,
+      "items": [
+        {"module": "rti"},
+        {"module": "mailbox"},
+        {"module": "offices"},
+        {"module": "deadline_tracker"}
+      ]
+    },
+    {
+      "id": "services",
+      "label_key": "nav.group.services",
+      "show_in_header": true,
+      "items": [
+        {"module": "services"},
+        {"module": "ration"}
+      ]
+    },
+    {
+      "id": "finance_transport",
+      "label_key": "nav.group.finance_transport",
+      "show_in_header": true,
+      "items": [
+        {"module": "bank"},
+        {"module": "railway"}
+      ]
+    },
+    {
+      "id": "welfare",
+      "label_key": "nav.group.welfare",
+      "show_in_header": true,
+      "items": [
+        {"module": "pension"}
+      ]
+    },
+    {
+      "id": "elections",
+      "label_key": "nav.group.elections",
+      "show_in_header": true,
+      "items": [
+        {"module": "voter"},
+        {"module": "voter", "page": "elections"}
+      ]
+    },
+    {
+      "id": "account",
+      "label_key": "nav.group.account",
+      "show_in_header": false,
+      "items": [
+        {"module": "account"}
+      ]
+    }
+  ],
+  "modules": [
+    {
+      "id": "helplines",
+      "path": "/helplines",
+      "title_key": "module.helplines.title",
+      "description_key": "module.helplines.description",
+      "icon": "✳",
+      "group": "security",
+      "available": true,
+      "index": true,
+      "pages": [
+        {"id": "home", "path": "/helplines", "title_key": "page.helplines.home"},
+        {"id": "women", "path": "/helplines/women-safety", "title_key": "page.helplines.women"},
+        {"id": "offline", "path": "/helplines/offline", "title_key": "page.helplines.offline"}
+      ]
+    },
+    {
+      "id": "women_safety",
+      "path": "/safety",
+      "title_key": "module.women_safety.title",
+      "description_key": "module.women_safety.description",
+      "discreet_title_key": "module.women_safety.discreet_title",
+      "discreet_description_key": "module.women_safety.discreet_description",
+      "icon": "◌",
+      "group": "security",
+      "available": true,
+      "index": true,
+      "discreet": true,
+      "pages": [
+        {"id": "home", "path": "/safety", "title_key": "page.women_safety.home"},
+        {"id": "evidence", "path": "/safety/evidence", "title_key": "page.women_safety.evidence"},
+        {"id": "complaint", "path": "/safety/complaint", "title_key": "page.women_safety.complaint"},
+        {"id": "rights", "path": "/safety/rights", "title_key": "page.women_safety.rights"},
+        {"id": "support", "path": "/safety/support", "title_key": "page.women_safety.support"},
+        {"id": "plan", "path": "/safety/safety-plan", "title_key": "page.women_safety.plan"},
+        {"id": "for_others", "path": "/safety/for-others", "title_key": "page.women_safety.for_others"},
+        {"id": "report", "path": "/safety/report-wrong-info", "title_key": "page.women_safety.report"},
+        {"id": "offline", "path": "/safety/offline", "title_key": "page.women_safety.offline"}
+      ]
+    },
+    {
+      "id": "rti",
+      "path": "/rti",
+      "title_key": "module.rti.title",
+      "description_key": "module.rti.description",
+      "icon": "▤",
+      "group": "rights",
+      "available": true,
+      "index": true,
+      "pages": [
+        {"id": "home", "path": "/rti", "title_key": "page.rti.home"},
+        {"id": "guide", "path": "/rti/guide", "title_key": "page.rti.guide"},
+        {"id": "authorities", "path": "/rti/authorities", "title_key": "page.rti.authorities"}
+      ]
+    },
+    {
+      "id": "mailbox",
+      "path": "/mailbox",
+      "title_key": "module.mailbox.title",
+      "description_key": "module.mailbox.description",
+      "icon": "✉",
+      "group": "rights",
+      "available": true,
+      "index": true,
+      "pages": [
+        {"id": "home", "path": "/mailbox", "title_key": "page.mailbox.home"},
+        {"id": "tips", "path": "/mailbox/tips", "title_key": "page.mailbox.tips"}
+      ]
+    },
+    {
+      "id": "offices",
+      "path": "/offices",
+      "title_key": "module.offices.title",
+      "description_key": "module.offices.description",
+      "icon": "⌖",
+      "group": "rights",
+      "available": true,
+      "index": true,
+      "pages": [
+        {"id": "home", "path": "/offices", "title_key": "page.offices.home"}
+      ]
+    },
+    {
+      "id": "deadline_tracker",
+      "path": null,
+      "title_key": "module.deadline_tracker.title",
+      "description_key": "module.deadline_tracker.description",
+      "icon": "◷",
+      "group": "rights",
+      "available": false,
+      "index": true,
+      "pages": []
+    },
+    {
+      "id": "services",
+      "path": "/services",
+      "title_key": "module.services.title",
+      "description_key": "module.services.description",
+      "icon": "◇",
+      "group": "services",
+      "available": true,
+      "index": true,
+      "pages": [
+        {"id": "home", "path": "/services", "title_key": "page.services.home"}
+      ]
+    },
+    {
+      "id": "ration",
+      "path": "/ration",
+      "title_key": "module.ration.title",
+      "description_key": "module.ration.description",
+      "icon": "⌂",
+      "group": "services",
+      "available": true,
+      "index": true,
+      "pages": [
+        {"id": "home", "path": "/ration", "title_key": "page.ration.home"},
+        {"id": "calculator", "path": "/ration/calculator", "title_key": "page.ration.calculator"},
+        {"id": "documents", "path": "/ration/documents", "title_key": "page.ration.documents"},
+        {"id": "ekyc", "path": "/ration/ekyc", "title_key": "page.ration.ekyc"},
+        {"id": "problem", "path": "/ration/problem", "title_key": "page.ration.problem"}
+      ]
+    },
+    {
+      "id": "bank",
+      "path": "/bank",
+      "title_key": "module.bank.title",
+      "description_key": "module.bank.description",
+      "icon": "▣",
+      "group": "finance_transport",
+      "available": true,
+      "index": true,
+      "pages": [
+        {"id": "home", "path": "/bank", "title_key": "page.bank.home"},
+        {"id": "complain", "path": "/bank/complain", "title_key": "page.bank.complain"},
+        {"id": "safety", "path": "/bank/safety", "title_key": "page.bank.safety"}
+      ]
+    },
+    {
+      "id": "railway",
+      "path": "/railway",
+      "title_key": "module.railway.title",
+      "description_key": "module.railway.description",
+      "icon": "⇢",
+      "group": "finance_transport",
+      "available": true,
+      "index": true,
+      "pages": [
+        {"id": "home", "path": "/railway", "title_key": "page.railway.home"},
+        {"id": "complain", "path": "/railway/complain", "title_key": "page.railway.complain"},
+        {"id": "safety", "path": "/railway/safety", "title_key": "page.railway.safety"},
+        {"id": "refund", "path": "/railway/refund-helper", "title_key": "page.railway.refund"}
+      ]
+    },
+    {
+      "id": "pension",
+      "path": "/pension",
+      "title_key": "module.pension.title",
+      "description_key": "module.pension.description",
+      "icon": "⌁",
+      "group": "welfare",
+      "available": true,
+      "index": true,
+      "pages": [
+        {"id": "home", "path": "/pension", "title_key": "page.pension.home"},
+        {"id": "eligibility", "path": "/pension/eligibility", "title_key": "page.pension.eligibility"},
+        {"id": "life_certificate", "path": "/pension/life-certificate", "title_key": "page.pension.life_certificate"},
+        {"id": "problem", "path": "/pension/problem", "title_key": "page.pension.problem"},
+        {"id": "family", "path": "/pension/family", "title_key": "page.pension.family"},
+        {"id": "safety", "path": "/pension/safety", "title_key": "page.pension.safety"},
+        {"id": "report", "path": "/pension/report-wrong-info", "title_key": "page.pension.report"}
+      ]
+    },
+    {
+      "id": "voter",
+      "path": "/voter",
+      "title_key": "module.voter.title",
+      "description_key": "module.voter.description",
+      "icon": "◉",
+      "group": "elections",
+      "available": true,
+      "index": true,
+      "pages": [
+        {"id": "home", "path": "/voter", "title_key": "page.voter.home"},
+        {"id": "elections", "path": "/voter/elections", "title_key": "page.voter.elections"},
+        {"id": "documents", "path": "/voter/documents", "title_key": "page.voter.documents"},
+        {"id": "candidate", "path": "/voter/candidate-info", "title_key": "page.voter.candidate"},
+        {"id": "accessibility", "path": "/voter/accessibility", "title_key": "page.voter.accessibility"},
+        {"id": "report", "path": "/voter/report-wrong-info", "title_key": "page.voter.report"}
+      ]
+    },
+    {
+      "id": "account",
+      "path": "/account",
+      "match_prefix": "/account",
+      "title_key": "module.account.title",
+      "description_key": "module.account.description",
+      "icon": "○",
+      "group": "account",
+      "available": true,
+      "index": true,
+      "noindex": true,
+      "pages": [
+        {"id": "home", "path": "/account", "title_key": "page.account.profile", "sitemap": false},
+        {"id": "security", "path": "/account/security", "title_key": "page.account.security", "sitemap": false},
+        {"id": "delete", "path": "/account/delete", "title_key": "page.account.delete", "sitemap": false}
+      ]
+    }
+  ]
+}

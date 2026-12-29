@@ -1,0 +1,1072 @@
+<!DOCTYPE html><html lang="hi"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OneDesk — एक जगह, सारी मदद (Grand Desktop)</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'navy-deep': '#14183A',
+        'navy': '#1E2A6B',
+        'saffron': '#C2410C',
+        'gold-hairline': '#D4AF37',
+        'emergency-red': '#E11D48',
+        'on-emergency': '#FFFFFF',
+        'service-rti': '#1E2A6B',
+        'service-ration': '#15803D',
+        'service-bank': '#0F766E',
+        'service-railway': '#1D4ED8',
+        'service-emergency': '#B91C1C',
+        'service-voter': '#6D28D9',
+        'service-women': '#BE185D',
+        'service-welfare': '#B45309',
+        'light-primary': '#1E2A6B',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-deep': '#14183A',
+        'light-primary-container': '#DEE0FF',
+        'light-on-primary-container': '#041256',
+        'light-accent': '#C2410C',
+        'light-on-accent': '#FFFFFF',
+        'light-accent-container': '#FFEDE8',
+        'light-on-accent-container': '#5D1800',
+        'light-saffron-tint': '#F7EAE2',
+        'light-surface': '#F4EFE6',
+        'light-surface-card': '#FBF8F2',
+        'light-surface-elevated': '#FFFFFF',
+        'light-surface-muted': '#E7E2D9',
+        'light-on-surface': '#1B1B1F',
+        'light-on-surface-muted': '#494740',
+        'light-outline': '#7A7770',
+        'light-outline-variant': '#CAC6BE',
+        'dark-primary': '#BAC3FF',
+        'dark-on-primary': '#041256',
+        'dark-primary-deep': '#0B0E24',
+        'dark-primary-container': '#364183',
+        'dark-on-primary-container': '#DEE0FF',
+        'dark-accent': '#FF8B64',
+        'dark-on-accent': '#390C00',
+        'dark-accent-container': '#5D1800',
+        'dark-on-accent-container': '#FFEDE8',
+        'dark-saffron-tint': '#231917',
+        'dark-surface': '#12131A',
+        'dark-surface-card': '#1B1D26',
+        'dark-surface-elevated': '#242733',
+        'dark-surface-muted': '#2F3039',
+        'dark-on-surface': '#F4EFE6',
+        'dark-on-surface-muted': '#CAC6BE',
+        'dark-outline': '#90909B',
+        'dark-outline-variant': '#454650',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Noto Sans Devanagari"', 'sans-serif'],
+        'wordmark': ['"Inter"', 'sans-serif'],
+        'headline': ['"Noto Sans Devanagari"', 'sans-serif'],
+        'title': ['"Noto Sans Devanagari"', 'sans-serif'],
+        'body': ['"Noto Sans Devanagari"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'hero-display': ['56px', { lineHeight: '72px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'hero-display-mobile': ['32px', { lineHeight: '44px', letterSpacing: '-0.2px', fontWeight: '800' }],
+        'wordmark': ['96px', { lineHeight: '96px', letterSpacing: '-2px', fontWeight: '800' }],
+        'wordmark-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-1px', fontWeight: '800' }],
+        'display-lg': ['40px', { lineHeight: '52px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '38px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-lg': ['34px', { lineHeight: '46px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['16px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['14px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'card-lift': '200ms',
+        'stage-flood': '320ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'card-lift': '0ms',
+        'stage-flood': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'card-lift': 'cubic-bezier(0.2, 0, 0, 1)',
+        'stage-flood': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&amp;family=Noto+Sans+Devanagari:wght@400;600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+
+    @media (max-width: 900px) {
+      #site-header-inner {
+        flex-wrap: wrap;
+        gap: 12px;
+      }
+      #site-header-inner > a,
+      #site-header-inner > div,
+      #site-header-inner nav {
+        width: 100%;
+      }
+      #site-header-inner nav {
+        order: 3;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        gap: 4px 12px;
+      }
+      #site-header-inner > div {
+        justify-content: space-between;
+        gap: 4px;
+      }
+    }
+
+    @media (max-width: 420px) {
+      #site-header-inner {
+        padding-inline: 12px;
+      }
+      #site-header-inner > div > button,
+      #site-header-inner > div > a {
+        padding-inline: 8px;
+      }
+    }
+
+    /* Cinematic Navy + Saffron Mesh & Faint Light Rays */
+    .hero-mesh {
+      background:
+        radial-gradient(circle at 18% 25%, rgba(194, 65, 12, 0.38) 0%, transparent 50%),
+        radial-gradient(circle at 82% 30%, rgba(30, 42, 107, 0.85) 0%, transparent 56%),
+        radial-gradient(circle at 50% 85%, rgba(212, 175, 55, 0.16) 0%, transparent 55%),
+        #14183A;
+    }
+    .hero-rays {
+      background: repeating-conic-gradient(
+        from 0deg at 68% 48%,
+        rgba(255, 255, 255, 0.04) 0deg 8deg,
+        transparent 8deg 24deg
+      );
+    }
+
+    /* Subtle Paper Grain */
+    .paper-grain {
+      background-image: radial-gradient(rgba(27, 27, 31, 0.035) 1px, transparent 0);
+      background-size: 14px 14px;
+    }
+
+    /* Jharokha Indian Arch Frame */
+    .jharokha-frame {
+      border-top-left-radius: 180px;
+      border-top-right-radius: 180px;
+      border-bottom-left-radius: 24px;
+      border-bottom-right-radius: 24px;
+      box-shadow:
+        inset 0 1px 0 rgba(255, 255, 255, 0.28),
+        0 20px 44px -12px rgba(10, 14, 36, 0.55);
+    }
+
+    /* Glossy 3D-style Orb Icon */
+    .glossy-orb {
+      box-shadow:
+        inset 0 3px 6px rgba(255, 255, 255, 0.45),
+        inset 0 -6px 12px rgba(0, 0, 0, 0.28),
+        0 12px 24px -6px rgba(0, 0, 0, 0.35);
+    }
+
+    /* Turntable Circular Stage */
+    .turntable-stage {
+      background: radial-gradient(circle, rgba(212, 175, 55, 0.26) 0%, rgba(255, 255, 255, 0.08) 55%, transparent 72%);
+      border: 1px dashed rgba(212, 175, 55, 0.45);
+    }
+
+    /* Glassmorphism Cards */
+    .glass-gold {
+      background: rgba(251, 248, 242, 0.84);
+      backdrop-filter: blur(10px);
+      box-shadow:
+        inset 0 1px 0 rgba(255, 255, 255, 0.65),
+        0 10px 28px -10px rgba(20, 24, 58, 0.12);
+    }
+    .dark .glass-gold {
+      background: rgba(27, 29, 38, 0.84);
+      box-shadow:
+        inset 0 1px 0 rgba(255, 255, 255, 0.1),
+        0 10px 28px -10px rgba(0, 0, 0, 0.45);
+    }
+    .glass-navy {
+      background: rgba(255, 255, 255, 0.08);
+      backdrop-filter: blur(10px);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.16);
+    }
+
+    /* Motion */
+    @keyframes floatSlow {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-8px); }
+    }
+    .animate-float-a { animation: floatSlow 5.5s ease-in-out infinite; }
+    .animate-float-b { animation: floatSlow 6.8s ease-in-out 1.2s infinite; }
+
+    @keyframes marqueeScroll {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+    .marquee-track {
+      display: flex;
+      width: max-content;
+      animation: marqueeScroll 32s linear infinite;
+    }
+
+    .burst-layer {
+      position: fixed;
+      inset: 0;
+      z-index: 40;
+      pointer-events: none;
+      opacity: 0;
+      transform: scale(0.05);
+      border-radius: 9999px;
+      transition: transform 320ms cubic-bezier(0.2, 0, 0, 1), opacity 220ms ease-out;
+    }
+    .burst-layer.is-active {
+      opacity: 0.92;
+      transform: scale(3.2);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+      .animate-float-a, .animate-float-b, .marquee-track {
+        animation: none !important;
+      }
+    }
+  </style>
+</head>
+<body class="bg-light-surface dark:bg-dark-surface text-light-on-surface dark:text-dark-on-surface font-body antialiased">
+
+  <div id="burst-overlay" class="burst-layer" aria-hidden="true"></div>
+
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <!-- TOP BAR -->
+    <header class="sticky top-0 z-30 bg-navy-deep/95 text-light-on-primary border-b border-gold-hairline/30">
+      <div id="site-header-inner" class="max-w-6xl mx-auto px-gutter-xl py-gutter-md flex items-center justify-between gap-gutter-lg">
+        <a href="#top" class="inline-flex items-center gap-gutter-sm min-h-[44px] focus-visible:outline focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-gold-hairline rounded-md">
+          <span class="w-10 h-10 rounded-md bg-saffron text-on-emergency flex items-center justify-center shrink-0 glossy-orb" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="4" y="4" width="16" height="16" rx="3"></rect>
+              <path d="M8 9h8"></path>
+              <path d="M8 13h6"></path>
+              <circle cx="16" cy="16" r="1.5" fill="currentColor" stroke="none"></circle>
+            </svg>
+          </span>
+          <span class="font-label text-headline-md font-bold tracking-tight text-light-on-primary" data-design-text-token="headline-md">OneDesk</span>
+        </a>
+
+        <nav aria-label="मुख्य नेविगेशन" class="flex items-center gap-gutter-lg">
+          <a href="#services-section" class="min-h-[44px] inline-flex items-center font-body text-body-md text-light-on-primary hover:text-gold-hairline focus-visible:outline focus-visible:outline-3 focus-visible:outline-gold-hairline rounded-sm" data-i18n="navServices">सभी सेवाएँ</a>
+          <a href="#how-section" class="min-h-[44px] inline-flex items-center font-body text-body-md text-light-on-primary hover:text-gold-hairline focus-visible:outline focus-visible:outline-3 focus-visible:outline-gold-hairline rounded-sm" data-i18n="navHow">कैसे काम करता है</a>
+          <a href="#trust-section" class="min-h-[44px] inline-flex items-center font-body text-body-md text-light-on-primary hover:text-gold-hairline focus-visible:outline focus-visible:outline-3 focus-visible:outline-gold-hairline rounded-sm" data-i18n="navTrust">भरोसा</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm">
+          <button id="theme-toggle" type="button" aria-label="डार्क मोड बदलें" class="inline-flex items-center justify-center min-h-[44px] min-w-[44px] rounded-full bg-light-surface-elevated/10 text-light-on-primary border border-gold-hairline/40 focus-visible:outline focus-visible:outline-3 focus-visible:outline-gold-hairline">
+            <span class="material-symbols-outlined text-title-lg" id="theme-icon" aria-hidden="true">dark_mode</span>
+          </button>
+
+          <button id="lang-toggle" type="button" aria-label="भाषा बदलें: हिन्दी या English" class="inline-flex items-center justify-center gap-gutter-xs min-h-[44px] px-gutter-md rounded-full bg-light-surface-elevated/10 text-light-on-primary border border-gold-hairline/40 font-label text-label-md focus-visible:outline focus-visible:outline-3 focus-visible:outline-gold-hairline">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">translate</span>
+            <span id="lang-label" data-design-text-token="label-md">हिन्दी / EN</span>
+          </button>
+
+          <!-- Direct one-tap emergency call -->
+          <a id="btn-112" data-component-id="button-destructive" data-component-type="button" data-component-variant="destructive" href="tel:112" aria-label="आपातकालीन नंबर 112 पर कॉल करें" class="inline-flex items-center justify-center gap-gutter-xs min-h-[56px] px-gutter-lg rounded-full bg-rose-100 text-rose-900 border border-rose-500 font-label hover:bg-rose-200 focus-visible:outline focus-visible:outline-3 focus-visible:outline-rose-900">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">call</span>
+            <span class="text-label-lg tabular-nums" data-design-text-token="label-lg">112</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main id="top" class="flex-1 flex flex-col">
+
+      <!-- 1. FULL-BLEED CINEMATIC HERO -->
+      <section aria-labelledby="hero-headline" class="relative overflow-hidden hero-mesh text-light-on-primary px-gutter-xl py-section">
+        <div class="absolute inset-0 hero-rays pointer-events-none" aria-hidden="true"></div>
+
+        <!-- Faint Jaali Lattice (6% opacity) -->
+        <svg class="absolute inset-0 w-full h-full opacity-[0.06] pointer-events-none" aria-hidden="true">
+          <defs>
+            <pattern id="jaali-hero-d" width="48" height="48" patternUnits="userSpaceOnUse">
+              <path d="M24 0 L48 24 L24 48 L0 24 Z M24 10 L38 24 L24 38 L10 24 Z" fill="none" stroke="#F4EFE6" stroke-width="1"></path>
+            </pattern>
+          </defs>
+          <rect width="100%" height="100%" fill="url(#jaali-hero-d)"></rect>
+        </svg>
+
+        <div class="relative max-w-6xl mx-auto grid grid-cols-12 items-center gap-gutter-xl z-10">
+          <!-- Left Editorial Column -->
+          <div class="col-span-7 flex flex-col items-start gap-gutter-lg">
+            <span class="px-gutter-md py-gutter-xs rounded-full glass-navy border border-gold-hairline/45 font-label text-label-md text-light-on-primary" data-i18n="heroEyebrow" data-design-text-token="label-md">
+              स्वतंत्र नागरिक गाइड
+            </span>
+
+            <h1 id="hero-headline" class="font-display text-hero-display text-light-on-primary text-balance" data-i18n="heroBigTitle" data-design-text-token="hero-display">
+              एक जगह, सारी मदद
+            </h1>
+
+            <p class="font-body text-body-lg text-light-primary-container max-w-prose text-pretty" data-i18n="heroSubtitle" data-design-text-token="body-lg">
+              सरकारी कामकाज, ज़रूरी दस्तावेज़ और आपातकालीन मदद की सरल, भरोसेमंद और बिना उलझन वाली हिंदी गाइड।
+            </p>
+
+            <!-- Floating Glossy 3D-Style Icons Row -->
+            <div class="flex items-center gap-gutter-md pt-gutter-sm" aria-hidden="true">
+              <span class="w-14 h-14 rounded-full bg-service-rti text-on-emergency flex items-center justify-center glossy-orb animate-float-a">
+                <span class="material-symbols-outlined text-headline-md">article</span>
+              </span>
+              <span class="w-11 h-11 rounded-full bg-service-ration text-on-emergency flex items-center justify-center glossy-orb animate-float-b">
+                <span class="material-symbols-outlined text-title-md">shopping_basket</span>
+              </span>
+              <span class="w-12 h-12 rounded-full bg-service-bank text-on-emergency flex items-center justify-center glossy-orb animate-float-a">
+                <span class="material-symbols-outlined text-title-lg">account_balance</span>
+              </span>
+              <span class="w-10 h-10 rounded-full bg-service-women text-on-emergency flex items-center justify-center glossy-orb animate-float-b">
+                <span class="material-symbols-outlined text-title-md">shield</span>
+              </span>
+            </div>
+          </div>
+
+          <!-- Right Column: Jharokha Arch + Turntable Circular Stage -->
+          <div class="col-span-5 flex justify-center">
+            <div class="w-full max-w-md jharokha-frame glass-navy border border-gold-hairline/55 p-gutter-xl pt-gutter-xl flex flex-col items-center text-center gap-gutter-md">
+              <div class="w-16 h-1 rounded-full bg-gold-hairline/75" aria-hidden="true"></div>
+
+              <!-- Turntable Circular Stage -->
+              <div class="w-full flex items-center justify-between gap-gutter-sm">
+                <button id="carousel-prev" type="button" aria-label="पिछली सेवा" class="inline-flex items-center justify-center min-h-[44px] min-w-[44px] rounded-full bg-light-surface-elevated/15 text-light-on-primary border border-gold-hairline/40 hover:bg-light-surface-elevated/25 focus-visible:outline focus-visible:outline-3 focus-visible:outline-gold-hairline shrink-0">
+                  <span class="material-symbols-outlined" aria-hidden="true">chevron_left</span>
+                </button>
+
+                <div class="relative flex items-center justify-center p-gutter-lg rounded-full turntable-stage">
+                  <button id="stage-center-btn" type="button" aria-label="आरटीआई की पूरी जानकारी खोलें" class="w-28 h-28 rounded-full flex items-center justify-center glossy-orb hover:scale-105 transition-transform duration-card-lift ease-card-lift focus-visible:outline focus-visible:outline-3 focus-visible:outline-offset-4 focus-visible:outline-gold-hairline shrink-0">
+                    <span id="stage-center-icon" class="flex items-center justify-center text-on-emergency scale-125"></span>
+                  </button>
+                </div>
+
+                <button id="carousel-next" type="button" aria-label="अगली सेवा" class="inline-flex items-center justify-center min-h-[44px] min-w-[44px] rounded-full bg-light-surface-elevated/15 text-light-on-primary border border-gold-hairline/40 hover:bg-light-surface-elevated/25 focus-visible:outline focus-visible:outline-3 focus-visible:outline-gold-hairline shrink-0">
+                  <span class="material-symbols-outlined" aria-hidden="true">chevron_right</span>
+                </button>
+              </div>
+
+              <!-- Circle Thumbnails -->
+              <div id="carousel-dots" class="flex flex-wrap items-center justify-center gap-gutter-xs" role="tablist" aria-label="सेवा चुनें"></div>
+
+              <div class="flex flex-col items-center gap-gutter-xs">
+                <h2 id="hero-service-title" class="font-headline text-headline-md text-light-on-primary text-balance" data-design-text-token="headline-md">
+                  आरटीआई (RTI)
+                </h2>
+                <p id="hero-service-desc" class="font-body text-body-md text-light-primary-container text-pretty" data-design-text-token="body-md">
+                  सरकारी काम की जानकारी मांगने की आसान अर्ज़ी लिखें।
+                </p>
+              </div>
+
+              <button id="hero-open-btn" type="button" class="inline-flex items-center justify-center gap-gutter-sm min-h-[48px] px-gutter-xl py-gutter-sm rounded-full bg-saffron text-on-emergency font-label hover:opacity-95 focus-visible:outline focus-visible:outline-3 focus-visible:outline-gold-hairline">
+                <span class="text-label-lg" data-i18n="openGuide" data-design-text-token="label-lg">जानकारी खोलें</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- HORIZONTAL SCROLLING SERVICE STRIP -->
+      <div class="bg-saffron text-on-emergency py-gutter-sm overflow-hidden border-y border-gold-hairline/45" aria-hidden="true">
+        <div class="marquee-track gap-gutter-xl font-label text-label-lg">
+          <span>● आरटीआई (RTI)</span>
+          <span>● राशन कार्ड</span>
+          <span>● बैंक मदद</span>
+          <span>● रेलवे सेवा</span>
+          <span>● आपातकालीन हेल्पलाइन</span>
+          <span>● मतदाता जानकारी</span>
+          <span>● महिला सुरक्षा</span>
+          <span>● पेंशन व कल्याण</span>
+          <span>● आरटीआई (RTI)</span>
+          <span>● राशन कार्ड</span>
+          <span>● बैंक मदद</span>
+          <span>● रेलवे सेवा</span>
+          <span>● आपातकालीन हेल्पलाइन</span>
+          <span>● मतदाता जानकारी</span>
+          <span>● महिला सुरक्षा</span>
+          <span>● पेंशन व कल्याण</span>
+        </div>
+      </div>
+
+      <!-- 2. CREAM SECTION WITH PAPER GRAIN + JAALI + QUICK ACTIONS + FEATURED 2-COL GRID -->
+      <section id="services-section" class="relative bg-light-surface dark:bg-dark-surface paper-grain px-gutter-xl py-section">
+        <svg class="absolute inset-0 w-full h-full opacity-[0.05] pointer-events-none" aria-hidden="true">
+          <defs>
+            <pattern id="jaali-cream-d" width="56" height="56" patternUnits="userSpaceOnUse">
+              <circle cx="28" cy="28" r="20" fill="none" stroke="#1E2A6B" stroke-width="1"></circle>
+              <path d="M28 0 L56 28 L28 56 L0 28 Z" fill="none" stroke="#C2410C" stroke-width="0.8"></path>
+            </pattern>
+          </defs>
+          <rect width="100%" height="100%" fill="url(#jaali-cream-d)"></rect>
+        </svg>
+
+        <div class="relative max-w-6xl mx-auto flex flex-col gap-section z-10">
+          <!-- Quick Actions -->
+          <div class="flex flex-col gap-gutter-md">
+            <h2 class="font-headline text-title-lg text-light-on-surface dark:text-dark-on-surface" data-i18n="quickActionsTitle" data-design-text-token="title-lg">
+              तुरंत काम (Quick Actions)
+            </h2>
+            <div class="grid grid-cols-4 gap-gutter-md">
+              <button type="button" data-service-id="rti" class="quick-action-btn glass-gold border border-gold-hairline/40 rounded-lg min-h-[56px] px-gutter-md py-gutter-sm flex items-center justify-center gap-gutter-sm hover:-translate-y-0.5 transition-transform duration-card-lift focus-visible:outline focus-visible:outline-3 focus-visible:outline-light-primary">
+                <span class="w-9 h-9 rounded-full bg-service-rti text-on-emergency flex items-center justify-center shrink-0 glossy-orb" aria-hidden="true">
+                  <span class="material-symbols-outlined text-title-md">edit_document</span>
+                </span>
+                <span class="font-label text-label-lg text-light-on-surface dark:text-dark-on-surface" data-i18n="qaRti" data-design-text-token="label-lg">RTI पत्र</span>
+              </button>
+
+              <a href="/bank" data-service-id="bank" class="quick-action-btn glass-gold border border-gold-hairline/40 rounded-lg min-h-[56px] px-gutter-md py-gutter-sm flex items-center justify-center gap-gutter-sm hover:-translate-y-0.5 transition-transform duration-card-lift focus-visible:outline focus-visible:outline-3 focus-visible:outline-light-primary no-underline">
+                <span class="w-9 h-9 rounded-full bg-service-bank text-on-emergency flex items-center justify-center shrink-0 glossy-orb" aria-hidden="true">
+                  <span class="material-symbols-outlined text-title-md">account_balance</span>
+                </span>
+                <span class="font-label text-label-lg text-light-on-surface dark:text-dark-on-surface" data-i18n="qaBank" data-design-text-token="label-lg">Bank Help</span>
+              </a>
+
+              <a href="/railway" data-service-id="railway" class="quick-action-btn glass-gold border border-gold-hairline/40 rounded-lg min-h-[56px] px-gutter-md py-gutter-sm flex items-center justify-center gap-gutter-sm hover:-translate-y-0.5 transition-transform duration-card-lift focus-visible:outline focus-visible:outline-3 focus-visible:outline-light-primary no-underline">
+                <span class="w-9 h-9 rounded-full bg-service-railway text-on-emergency flex items-center justify-center shrink-0 glossy-orb" aria-hidden="true">
+                  <span class="material-symbols-outlined text-title-md">train</span>
+                </span>
+                <span class="font-label text-label-lg text-light-on-surface dark:text-dark-on-surface" data-i18n="qaRailway" data-design-text-token="label-lg">Railway Help</span>
+              </a>
+
+              <a href="/ration" data-service-id="ration" class="quick-action-btn glass-gold border border-gold-hairline/40 rounded-lg min-h-[56px] px-gutter-md py-gutter-sm flex items-center justify-center gap-gutter-sm hover:-translate-y-0.5 transition-transform duration-card-lift focus-visible:outline focus-visible:outline-3 focus-visible:outline-light-primary no-underline">
+                <span class="w-9 h-9 rounded-full bg-service-ration text-on-emergency flex items-center justify-center shrink-0 glossy-orb" aria-hidden="true">
+                  <span class="material-symbols-outlined text-title-md">shopping_basket</span>
+                </span>
+                <span class="font-label text-label-lg text-light-on-surface dark:text-dark-on-surface" data-i18n="qaRation" data-design-text-token="label-lg">राशन कार्ड</span>
+              </a>
+
+              <a href="/helplines" class="quick-action-btn glass-gold border border-gold-hairline/40 rounded-lg min-h-[56px] px-gutter-md py-gutter-sm flex items-center justify-center gap-gutter-sm hover:-translate-y-0.5 transition-transform duration-card-lift focus-visible:outline focus-visible:outline-3 focus-visible:outline-light-primary">
+                <span class="w-9 h-9 rounded-full bg-service-emergency text-on-emergency flex items-center justify-center shrink-0 glossy-orb" aria-hidden="true">
+                  <span class="material-symbols-outlined text-title-md">support_agent</span>
+                </span>
+                <span class="font-label text-label-lg text-light-on-surface dark:text-dark-on-surface" data-i18n="qaHelplines" data-design-text-token="label-lg">हेल्पलाइन</span>
+              </a>
+
+              <a href="/services" class="quick-action-btn glass-gold border border-gold-hairline/40 rounded-lg min-h-[56px] px-gutter-md py-gutter-sm flex items-center justify-center gap-gutter-sm hover:-translate-y-0.5 transition-transform duration-card-lift focus-visible:outline focus-visible:outline-3 focus-visible:outline-light-primary">
+                <span class="w-9 h-9 rounded-full bg-service-rti text-on-emergency flex items-center justify-center shrink-0 glossy-orb" aria-hidden="true">
+                  <span class="material-symbols-outlined text-title-md">description</span>
+                </span>
+                <span class="font-label text-label-lg text-light-on-surface dark:text-dark-on-surface">सेवा मार्गदर्शिका</span>
+              </a>
+
+              <a href="/offices" class="quick-action-btn glass-gold border border-gold-hairline/40 rounded-lg min-h-[56px] px-gutter-md py-gutter-sm flex items-center justify-center gap-gutter-sm hover:-translate-y-0.5 transition-transform duration-card-lift focus-visible:outline focus-visible:outline-3 focus-visible:outline-light-primary">
+                <span class="w-9 h-9 rounded-full bg-service-rti text-on-emergency flex items-center justify-center shrink-0 glossy-orb" aria-hidden="true">
+                  <span class="material-symbols-outlined text-title-md">account_balance</span>
+                </span>
+                <span class="font-label text-label-lg text-light-on-surface dark:text-dark-on-surface">कार्यालय निर्देशिका</span>
+              </a>
+
+              <a href="/mailbox" class="quick-action-btn glass-gold border border-gold-hairline/40 rounded-lg min-h-[56px] px-gutter-md py-gutter-sm flex items-center justify-center gap-gutter-sm hover:-translate-y-0.5 transition-transform duration-card-lift focus-visible:outline focus-visible:outline-3 focus-visible:outline-light-primary">
+                <span class="w-9 h-9 rounded-full bg-service-rti text-on-emergency flex items-center justify-center shrink-0 glossy-orb" aria-hidden="true">
+                  <span class="material-symbols-outlined text-title-md">mail</span>
+                </span>
+                <span class="font-label text-label-lg text-light-on-surface dark:text-dark-on-surface">Citizen Mailbox</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- All Services Grid (Featured card spans 2 columns) -->
+          <div class="flex flex-col gap-gutter-md">
+            <h2 class="font-headline text-headline-lg text-light-on-surface dark:text-dark-on-surface" data-i18n="allServicesTitle" data-design-text-token="headline-lg">
+              सभी नागरिक सेवाएँ
+            </h2>
+            <div id="services-grid" class="grid grid-cols-3 gap-gutter-lg items-stretch"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- BLOCK-PRINT BORDER STRIP -->
+      <div class="w-full h-6 bg-light-saffron-tint dark:bg-dark-saffron-tint flex items-center overflow-hidden" aria-hidden="true">
+        <svg class="w-full h-4 opacity-45" preserveAspectRatio="none">
+          <defs>
+            <pattern id="blockprint-d" width="36" height="16" patternUnits="userSpaceOnUse">
+              <path d="M9 2 L16 8 L9 14 L2 8 Z M27 2 L34 8 L27 14 L20 8 Z" fill="#C2410C"></path>
+              <circle cx="18" cy="8" r="2.2" fill="#1E2A6B"></circle>
+            </pattern>
+          </defs>
+          <rect width="100%" height="100%" fill="url(#blockprint-d)"></rect>
+        </svg>
+      </div>
+
+      <!-- 3. SAFFRON TINT SECTION: HOW IT WORKS WITH CURVED CONNECTING PATH -->
+      <section id="how-section" aria-labelledby="how-heading" class="relative bg-light-saffron-tint dark:bg-dark-saffron-tint px-gutter-xl py-section overflow-hidden">
+        <!-- Faint Rangoli Motif -->
+        <svg class="absolute right-8 top-6 w-80 h-80 opacity-[0.07] pointer-events-none" viewBox="0 0 200 200" aria-hidden="true">
+          <circle cx="100" cy="100" r="88" fill="none" stroke="#C2410C" stroke-width="1.5"></circle>
+          <circle cx="100" cy="100" r="62" fill="none" stroke="#1E2A6B" stroke-width="1.5"></circle>
+          <path d="M100 10 L190 100 L100 190 L10 100 Z" fill="none" stroke="#C2410C" stroke-width="1.5"></path>
+        </svg>
+
+        <div class="relative max-w-6xl mx-auto flex flex-col gap-gutter-xl z-10">
+          <h2 id="how-heading" class="font-headline text-headline-lg text-light-on-surface dark:text-dark-on-surface" data-i18n="howTitle" data-design-text-token="headline-lg">
+            यह कैसे काम करता है
+          </h2>
+
+          <div class="relative grid grid-cols-3 gap-gutter-xl items-stretch">
+            <!-- Horizontal Curved Connecting Line -->
+            <svg class="absolute left-16 right-16 top-10 w-[calc(100%-128px)] h-12 pointer-events-none" viewBox="0 0 600 48" preserveAspectRatio="none" aria-hidden="true">
+              <path d="M0 24 Q 150 4, 300 24 T 600 24" fill="none" stroke="#C2410C" stroke-width="2.5" stroke-dasharray="8 6"></path>
+            </svg>
+
+            <article class="glass-gold border border-gold-hairline/45 rounded-xl p-gutter-xl flex flex-col gap-gutter-md relative h-full">
+              <div class="w-14 h-14 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center font-label text-headline-md glossy-orb tabular-nums">1</div>
+              <h3 class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface" data-i18n="step1Title" data-design-text-token="title-lg">सेवा चुनें</h3>
+              <p class="font-body text-body-md text-balance text-light-on-surface-muted dark:text-dark-on-surface-muted" data-i18n="step1Desc" data-design-text-token="body-md">ऊपर दी गई सूची से अपनी ज़रूरत की सेवा चुनें।</p>
+            </article>
+
+            <article class="glass-gold border border-gold-hairline/45 rounded-xl p-gutter-xl flex flex-col gap-gutter-md relative h-full">
+              <div class="w-14 h-14 rounded-full bg-saffron text-on-emergency flex items-center justify-center font-label text-headline-md glossy-orb tabular-nums">2</div>
+              <h3 class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface" data-i18n="step2Title" data-design-text-token="title-lg">चेकलिस्ट देखें</h3>
+              <p class="font-body text-body-md text-balance text-light-on-surface-muted dark:text-dark-on-surface-muted" data-i18n="step2Desc" data-design-text-token="body-md">ज़रूरी कागज़ात और आसान नियम एक नज़र में समझें।</p>
+            </article>
+
+            <article class="glass-gold border border-gold-hairline/45 rounded-xl p-gutter-xl flex flex-col gap-gutter-md relative h-full">
+              <div class="w-14 h-14 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center font-label text-headline-md glossy-orb tabular-nums">3</div>
+              <h3 class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface" data-i18n="step3Title" data-design-text-token="title-lg">कदम उठाएँ</h3>
+              <p class="font-body text-body-md text-balance text-light-on-surface-muted dark:text-dark-on-surface-muted" data-i18n="step3Desc" data-design-text-token="body-md">तैयार पत्र, शिकायत मेल या सही सरकारी लिंक का उपयोग करें।</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. DEEP NAVY TRUST STRIP -->
+      <section id="trust-section" aria-labelledby="trust-heading" class="bg-navy-deep text-light-on-primary px-gutter-xl py-section">
+        <h2 id="trust-heading" class="sr-only">विश्वास और सुरक्षा</h2>
+        <div class="max-w-6xl mx-auto grid grid-cols-3 gap-gutter-lg">
+          <div class="glass-navy border border-gold-hairline/40 rounded-xl p-gutter-lg flex items-start gap-gutter-sm">
+            <span class="material-symbols-outlined text-gold-hairline shrink-0 mt-0.5" aria-hidden="true">verified_user</span>
+            <p class="font-body text-body-md text-light-on-primary" data-i18n="trust1" data-design-text-token="body-md">
+              स्वतंत्र नागरिक गाइड — यह कोई सरकारी वेबसाइट नहीं है।
+            </p>
+          </div>
+          <div class="glass-navy border border-gold-hairline/40 rounded-xl p-gutter-lg flex items-start gap-gutter-sm">
+            <span class="material-symbols-outlined text-gold-hairline shrink-0 mt-0.5" aria-hidden="true">fact_check</span>
+            <p class="font-body text-body-md text-light-on-primary" data-i18n="trust2" data-design-text-token="body-md">
+              हर पेज पर आधिकारिक स्रोत और अंतिम जाँच की तारीख [date] दर्ज है।
+            </p>
+          </div>
+          <div class="glass-navy border border-gold-hairline/40 rounded-xl p-gutter-lg flex items-start gap-gutter-sm">
+            <span class="material-symbols-outlined text-gold-hairline shrink-0 mt-0.5" aria-hidden="true">lock</span>
+            <p class="font-body text-body-md text-light-on-primary" data-i18n="trust3" data-design-text-token="body-md">
+              हम कभी भी आपका आधार, पैन या बैंक विवरण नहीं मांगते।
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- 5. FOOTER WITH GIANT FADED WORDMARK -->
+    <footer class="bg-light-surface-card dark:bg-dark-surface-card border-t border-gold-hairline/40 overflow-hidden">
+      <div class="max-w-6xl mx-auto px-gutter-xl pt-gutter-xl pb-gutter-md flex flex-col gap-gutter-lg">
+        <div class="flex items-start justify-between gap-gutter-xl">
+          <div class="flex flex-col gap-gutter-sm max-w-prose">
+            <span class="font-label text-title-lg font-bold text-light-primary-deep dark:text-dark-on-surface" data-design-text-token="title-lg">OneDesk</span>
+            <p class="font-body text-body-md text-light-on-surface-muted dark:text-dark-on-surface-muted" data-i18n="footerAbout" data-design-text-token="body-md">
+              OneDesk एक स्वतंत्र जन-सहायता मंच है जो सरकारी प्रक्रियाओं को सरल हिंदी और अंग्रेज़ी में समझाता है।
+            </p>
+            <p class="font-body text-body-md text-light-on-surface-muted dark:text-dark-on-surface-muted" data-i18n="footerDisclaimer" data-design-text-token="body-md">
+              अस्वीकरण: हम किसी मंत्रालय या सरकारी विभाग से संबद्ध नहीं हैं। अंतिम जाँच: [date]।
+            </p>
+          </div>
+          <div class="flex items-center gap-gutter-md shrink-0">
+            <button type="button" onclick="setLanguage(&#39;hi&#39;)" class="min-h-[44px] px-gutter-sm font-body text-body-md underline text-light-primary dark:text-dark-primary">हिन्दी</button>
+            <button type="button" onclick="setLanguage(&#39;en&#39;)" class="min-h-[44px] px-gutter-sm font-label text-body-md underline text-light-primary dark:text-dark-primary">English</button>
+          </div>
+        </div>
+
+        <!-- Giant Faded Wordmark -->
+        <p class="font-wordmark text-wordmark text-light-primary/10 dark:text-dark-on-surface/10 select-none text-center" aria-hidden="true">
+          OneDesk
+        </p>
+      </div>
+    </footer>
+  </div>
+
+  <!-- SERVICE INFO PANEL MODAL -->
+  <dialog id="service-modal" aria-labelledby="modal-service-title" aria-describedby="modal-service-desc" class="rounded-xl bg-light-surface-card dark:bg-dark-surface-card text-light-on-surface dark:text-dark-on-surface p-gutter-xl max-w-lg w-full shadow-xl border border-gold-hairline/50 backdrop:bg-navy-deep/75">
+    <header class="flex items-start justify-between gap-gutter-md mb-gutter-md">
+      <div class="flex items-center gap-gutter-sm">
+        <span id="modal-service-badge" class="w-12 h-12 rounded-md flex items-center justify-center text-on-emergency shrink-0 glossy-orb" aria-hidden="true"></span>
+        <div>
+          <h2 id="modal-service-title" class="font-title text-title-lg" data-design-text-token="title-lg"></h2>
+          <p id="modal-service-desc" class="font-body text-body-md text-light-on-surface-muted dark:text-dark-on-surface-muted" data-design-text-token="body-md"></p>
+        </div>
+      </div>
+      <button id="modal-close-btn" type="button" aria-label="बंद करें" class="inline-flex items-center justify-center min-h-[44px] min-w-[44px] rounded-full bg-light-surface-muted dark:bg-dark-surface-muted text-light-on-surface dark:text-dark-on-surface">
+        <span class="material-symbols-outlined" aria-hidden="true">close</span>
+      </button>
+    </header>
+    <div class="flex flex-col gap-gutter-md mb-gutter-lg">
+      <div>
+        <h3 class="font-title text-title-md mb-gutter-xs" data-i18n="checklistHeading" data-design-text-token="title-md">ज़रूरी कदम (Checklist)</h3>
+        <ul id="modal-checklist" class="flex flex-col gap-gutter-xs font-body text-body-md"></ul>
+      </div>
+      <div class="p-gutter-sm rounded-md bg-light-surface dark:bg-dark-surface border border-gold-hairline/40">
+        <p id="modal-source" class="font-label text-label-md text-light-on-surface-muted dark:text-dark-on-surface-muted" data-design-text-token="label-md"></p>
+      </div>
+    </div>
+    <footer class="flex flex-wrap items-center justify-end gap-gutter-sm">
+      <button id="modal-dismiss-btn" type="button" class="inline-flex items-center justify-center min-h-[44px] px-gutter-md rounded-full bg-light-surface-muted dark:bg-dark-surface-muted text-light-on-surface dark:text-dark-on-surface font-label">
+        <span class="text-label-lg" data-i18n="closeBtn" data-design-text-token="label-lg">बंद करें</span>
+      </button>
+      <a id="modal-action-link" href="#action" class="inline-flex items-center justify-center min-h-[44px] px-gutter-lg rounded-full bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-label">
+        <span id="modal-action-text" class="text-label-lg" data-design-text-token="label-lg"></span>
+      </a>
+    </footer>
+  </dialog>
+
+  <script>
+    const SERVICES = [
+      {
+        id: 'rti',
+        featured: true,
+        colorClass: 'bg-service-rti',
+        washStyle: 'linear-gradient(135deg, rgba(30,42,107,0.14) 0%, rgba(251,248,242,0.88) 70%)',
+        hex: '#1E2A6B',
+        hiTitle: 'आरटीआई (RTI)',
+        enTitle: 'RTI Application',
+        hiDesc: 'सरकारी काम की जानकारी मांगने की आसान अर्ज़ी लिखें और जवाब पाने का तरीका जानें।',
+        enDesc: 'Write a simple application to request public government info and track replies.',
+        hiChecklist: ['विभाग और लोक सूचना अधिकारी (PIO) का नाम लिखें', 'अपने सवाल साफ़ और छोटे बिंदुओं में लिखें', 'निर्धारित शुल्क [number] जोड़ें'],
+        enChecklist: ['Identify the department and Public Information Officer (PIO)', 'Keep your questions clear and numbered', 'Attach prescribed fee [number]'],
+        hiSource: 'स्रोत: [source] • अंतिम जाँच: [date]',
+        enSource: 'Source: [source] • Last verified: [date]',
+        hiAction: 'RTI पत्र का नमूना देखें',
+        enAction: 'View RTI Letter Template',
+        svg: '<svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="8" y1="13" x2="16" y2="13"/><line x1="8" y1="17" x2="13" y2="17"/></svg>'
+      },
+      {
+        id: 'ration',
+        colorClass: 'bg-service-ration',
+        washStyle: 'linear-gradient(135deg, rgba(21,128,61,0.12) 0%, rgba(251,248,242,0.88) 70%)',
+        hex: '#15803D',
+        hiTitle: 'राशन कार्ड',
+        enTitle: 'Ration Card',
+        hiDesc: 'नया नाम जोड़ें, कार्ड सुधारें या राशन की शिकायत करें।',
+        enDesc: 'Add family members, update details, or report ration issues.',
+        hiChecklist: ['परिवार के मुखिया का नाम और पता जांचें', 'नए सदस्य के प्रमाण की कॉपी रखें', 'शिकायत के लिए हेल्पलाइन [number] देखें'],
+        enChecklist: ['Verify head-of-family details and address', 'Keep certificate copy for new members', 'Use helpline [number] for complaints'],
+        hiSource: 'स्रोत: [source] • अंतिम जाँच: [date]',
+        enSource: 'Source: [source] • Last verified: [date]',
+        hiAction: 'राशन चेकलिस्ट खोलें',
+        enAction: 'Open Ration Checklist',
+        svg: '<svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 10h14l-1.5 9h-11Z"/><path d="M9 10V7a3 3 0 0 1 6 0v3"/><line x1="12" y1="13" x2="12" y2="16"/></svg>'
+      },
+      {
+        id: 'bank',
+        colorClass: 'bg-service-bank',
+        washStyle: 'linear-gradient(135deg, rgba(15,118,110,0.12) 0%, rgba(251,248,242,0.88) 70%)',
+        hex: '#0F766E',
+        hiTitle: 'बैंक मदद',
+        enTitle: 'Bank Help',
+        hiDesc: 'गलत पैसे कटने, केवाईसी (KYC) और लोकपाल शिकायत की राह।',
+        enDesc: 'Fix wrong deductions, KYC holds, and Ombudsman complaints.',
+        hiChecklist: ['लेनदेन की तारीख [date] और रेफ़रेंस नंबर नोट करें', 'बैंक की आधिकारिक ईमेल पर लिखित शिकायत भेजें', 'समाधान न होने पर लोकपाल पोर्टल पर जाएँ'],
+        enChecklist: ['Note transaction date [date] and reference number', 'Send written complaint to your bank email first', 'Escalate to Ombudsman portal if unresolved'],
+        hiSource: 'स्रोत: [source] • अंतिम जाँच: [date]',
+        enSource: 'Source: [source] • Last verified: [date]',
+        hiAction: 'शिकायत मेल तैयार करें',
+        enAction: 'Draft Complaint Email',
+        svg: '<svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10h18"/><path d="M5 10v8"/><path d="M10 10v8"/><path d="M14 10v8"/><path d="M19 10v8"/><path d="M2 20h20"/><path d="M12 3L2 8h20L12 3z"/></svg>'
+      },
+      {
+        id: 'railway',
+        colorClass: 'bg-service-railway',
+        washStyle: 'linear-gradient(135deg, rgba(29,78,216,0.12) 0%, rgba(251,248,242,0.88) 70%)',
+        hex: '#1D4ED8',
+        hiTitle: 'रेलवे सेवा',
+        enTitle: 'Railway Help',
+        hiDesc: 'टिकट रिफंड (TDR), कोच सफ़ाई और यात्रा सहायता।',
+        enDesc: 'Ticket refund (TDR), coach cleanliness, and travel assistance.',
+        hiChecklist: ['PNR नंबर और यात्रा की तारीख [date] तैयार रखें', 'ट्रेन रद्द होने पर समय पर TDR भरें', 'सहायता नंबर [number] का उपयोग करें'],
+        enChecklist: ['Keep your PNR number and journey date [date] handy', 'File TDR within the time limit for cancellations', 'Use helpline [number] for live journey help'],
+        hiSource: 'स्रोत: [source] • अंतिम जाँच: [date]',
+        enSource: 'Source: [source] • Last verified: [date]',
+        hiAction: 'रेलवे मदद गाइड देखें',
+        enAction: 'View Railway Guide',
+        svg: '<svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="14" height="14" rx="3"/><path d="M5 11h14"/><circle cx="8.5" cy="14" r="1"/><circle cx="15.5" cy="14" r="1"/><path d="M7 17l-2 4"/><path d="M17 17l2 4"/></svg>'
+      },
+      {
+        id: 'emergency',
+        colorClass: 'bg-service-emergency',
+        washStyle: 'linear-gradient(135deg, rgba(254,226,226,0.9) 0%, rgba(251,248,242,0.88) 70%)',
+        hex: '#B91C1C',
+        hiTitle: 'आपातकालीन हेल्पलाइन',
+        enTitle: 'Emergency Helplines',
+        hiDesc: 'सत्यापित नंबर और मार्गदर्शन देखें। अपुष्ट नंबर पर कॉल उपलब्ध नहीं है।',
+        enDesc: 'View the directory. Unverified numbers cannot be called.',
+        svg: '<svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0 1 22 16.92z"/></svg>'
+      },
+      {
+        id: 'voter',
+        colorClass: 'bg-service-voter',
+        washStyle: 'linear-gradient(135deg, rgba(109,40,217,0.12) 0%, rgba(251,248,242,0.88) 70%)',
+        hex: '#6D28D9',
+        hiTitle: 'मतदाता जानकारी',
+        enTitle: 'Voter Info',
+        hiDesc: 'मतदान की पात्रता, दस्तावेज़, अधिकार और आधिकारिक सेवाओं की जानकारी।',
+        enDesc: 'Information-only help about eligibility, documents, rights, and official services.',
+        hiChecklist: ['मतदान की पात्रता और मतदान-दिवस के चरण समझें', 'स्वीकार्य दस्तावेज़ की आधिकारिक जानकारी देखें', 'शपथ-पत्र और आधिकारिक सेवाओं की जानकारी लें'],
+        enChecklist: ['Understand voting eligibility and voting-day steps', 'Check accepted documents through official sources', 'Read affidavit and official-service information'],
+        hiSource: 'स्रोत: [source] • अंतिम जाँच: [date]',
+        enSource: 'Source: [source] • Last verified: [date]',
+        hiAction: 'मतदाता गाइड खोलें',
+        enAction: 'Open Voter Guide',
+        svg: '<svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M9 12l2 2 4-4"/></svg>'
+      },
+      {
+        id: 'women',
+        colorClass: 'bg-service-women',
+        washStyle: 'linear-gradient(135deg, rgba(190,24,93,0.12) 0%, rgba(251,248,242,0.88) 70%)',
+        hex: '#BE185D',
+        hiTitle: 'महिला सुरक्षा',
+        enTitle: 'Women Safety',
+        hiDesc: 'महिला हेल्पलाइन, वन-स्टॉप सेंटर और कानूनी मदद।',
+        enDesc: 'Confidential helplines, One Stop Centres, and legal aid.',
+        hiChecklist: ['महिला हेल्पलाइन [number] पर कॉल करें', 'ज़िले के वन-स्टॉप सेंटर की मदद लें', 'निःशुल्क कानूनी सलाह के लिए संपर्क करें'],
+        enChecklist: ['Call women helpline [number] anytime', 'Locate your district One Stop Centre', 'Reach legal aid helpline [number]'],
+        hiSource: 'स्रोत: [source] • अंतिम जाँच: [date]',
+        enSource: 'Source: [source] • Last verified: [date]',
+        hiAction: 'सुरक्षा सहायता देखें',
+        enAction: 'View Safety Resources',
+        svg: '<svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg>'
+      },
+      {
+        id: 'welfare',
+        colorClass: 'bg-service-welfare',
+        washStyle: 'linear-gradient(135deg, rgba(180,83,9,0.12) 0%, rgba(251,248,242,0.88) 70%)',
+        hex: '#B45309',
+        hiTitle: 'पेंशन व कल्याण',
+        enTitle: 'Pension & Welfare',
+        hiDesc: 'वृद्धावस्था, विधवा और दिव्यांग पेंशन की पात्रता जानें।',
+        enDesc: 'Check eligibility and status for senior, widow, and disability pensions.',
+        hiChecklist: ['आयु, आय या दिव्यांग प्रमाण की शर्तें जांचें', 'पास के जन-सेवा केंद्र से आवेदन प्रक्रिया समझें', 'पेंशन रुकने पर ब्लॉक कार्यालय में जांच करें'],
+        enChecklist: ['Check age, income, or disability criteria', 'Review application steps at your nearest center', 'Verify status at block office if stopped'],
+        hiSource: 'स्रोत: [source] • अंतिम जाँच: [date]',
+        enSource: 'Source: [source] • Last verified: [date]',
+        hiAction: 'पेंशन चेकलिस्ट देखें',
+        enAction: 'View Pension Checklist',
+        svg: '<svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M5 20a7 7 0 0 1 14 0"/></svg>'
+      }
+    ];
+
+    const I18N = {
+      hi: {
+        navServices: 'सभी सेवाएँ',
+        navHow: 'कैसे काम करता है',
+        navTrust: 'भरोसा',
+        heroEyebrow: 'स्वतंत्र नागरिक गाइड',
+        heroBigTitle: 'एक जगह, सारी मदद',
+        heroSubtitle: 'सरकारी कामकाज, ज़रूरी दस्तावेज़ और आपातकालीन मदद की सरल, भरोसेमंद और बिना उलझन वाली हिंदी गाइड।',
+        openGuide: 'जानकारी खोलें',
+        quickActionsTitle: 'तुरंत काम (Quick Actions)',
+        qaRti: 'RTI पत्र',
+        qaMail: 'शिकायत मेल',
+        qaRation: 'राशन कार्ड',
+        qaBank: 'Bank Help',
+        qaRailway: 'Railway Help',
+        qaHelplines: 'हेल्पलाइन',
+        allServicesTitle: 'सभी नागरिक सेवाएँ',
+        howTitle: 'यह कैसे काम करता है',
+        step1Title: 'सेवा चुनें',
+        step1Desc: 'ऊपर दी गई सूची से अपनी ज़रूरत की सेवा चुनें।',
+        step2Title: 'चेकलिस्ट देखें',
+        step2Desc: 'ज़रूरी कागज़ात और आसान नियम एक नज़र में समझें।',
+        step3Title: 'कदम उठाएँ',
+        step3Desc: 'तैयार पत्र, शिकायत मेल या सही सरकारी लिंक का उपयोग करें।',
+        trust1: 'स्वतंत्र नागरिक गाइड — यह कोई सरकारी वेबसाइट नहीं है।',
+        trust2: 'हर पेज पर आधिकारिक स्रोत और अंतिम जाँच की तारीख [date] दर्ज है।',
+        trust3: 'हम कभी भी आपका आधार, पैन या बैंक विवरण नहीं मांगते।',
+        footerAbout: 'OneDesk एक स्वतंत्र जन-सहायता मंच है जो सरकारी प्रक्रियाओं को सरल हिंदी और अंग्रेज़ी में समझाता है।',
+        footerDisclaimer: 'अस्वीकरण: हम किसी मंत्रालय या सरकारी विभाग से संबद्ध नहीं हैं। अंतिम जाँच: [date]।',
+        checklistHeading: 'ज़रूरी कदम (Checklist)',
+        closeBtn: 'बंद करें',
+        langBtn: 'हिन्दी / EN'
+      },
+      en: {
+        navServices: 'All Services',
+        navHow: 'How It Works',
+        navTrust: 'Trust',
+        heroEyebrow: 'Independent Civic Guide',
+        heroBigTitle: 'One Place, Every Help',
+        heroSubtitle: 'A calm, plain-language civic guide for public services, essential documents, and emergency helplines.',
+        openGuide: 'Open Guide',
+        quickActionsTitle: 'Quick Actions',
+        qaRti: 'RTI Letter',
+        qaMail: 'Complaint Mail',
+        qaRation: 'Ration Card',
+        qaBank: 'Bank Help',
+        qaRailway: 'Railway Help',
+        qaHelplines: 'Helplines',
+        allServicesTitle: 'All Citizen Services',
+        howTitle: 'How It Works',
+        step1Title: 'Pick a service',
+        step1Desc: 'Choose the civic service you need from the list above.',
+        step2Title: 'Follow the checklist',
+        step2Desc: 'See required documents and plain-language rules at a glance.',
+        step3Title: 'Take action',
+        step3Desc: 'Use our letter template, complaint email, or verified link.',
+        trust1: 'Independent guide — not an official government website.',
+        trust2: 'Verified sources and last-checked date [date] shown on every page.',
+        trust3: 'We never ask for your Aadhaar, PAN, or bank details.',
+        footerAbout: 'OneDesk is an independent civic help guide explaining public processes in plain Hindi and English.',
+        footerDisclaimer: 'Disclaimer: Not affiliated with any government ministry. Last verified: [date].',
+        checklistHeading: 'Key Steps (Checklist)',
+        closeBtn: 'Close',
+        langBtn: 'EN / हिन्दी'
+      }
+    };
+
+    let currentLang = 'hi';
+    let currentIndex = 0;
+
+    const stageCenterBtn = document.getElementById('stage-center-btn');
+    const stageCenterIcon = document.getElementById('stage-center-icon');
+    const heroTitle = document.getElementById('hero-service-title');
+    const heroDesc = document.getElementById('hero-service-desc');
+    const dotsContainer = document.getElementById('carousel-dots');
+    const servicesGrid = document.getElementById('services-grid');
+    const burstOverlay = document.getElementById('burst-overlay');
+    const serviceModal = document.getElementById('service-modal');
+
+    function mod(n, m) {
+      return ((n % m) + m) % m;
+    }
+
+    function renderStage() {
+      const curr = SERVICES[currentIndex];
+      stageCenterBtn.className = `w-28 h-28 rounded-full flex items-center justify-center glossy-orb hover:scale-105 transition-transform duration-card-lift ease-card-lift focus-visible:outline focus-visible:outline-3 focus-visible:outline-offset-4 focus-visible:outline-gold-hairline shrink-0 ${curr.colorClass}`;
+      stageCenterIcon.innerHTML = curr.svg;
+      stageCenterBtn.setAttribute('aria-label', currentLang === 'hi' ? `${curr.hiTitle} की जानकारी खोलें` : `Open ${curr.enTitle} guide`);
+
+      heroTitle.textContent = currentLang === 'hi' ? curr.hiTitle : curr.enTitle;
+      heroDesc.textContent = currentLang === 'hi' ? curr.hiDesc : curr.enDesc;
+
+      dotsContainer.innerHTML = '';
+      SERVICES.forEach((s, idx) => {
+        const dot = document.createElement('button');
+        dot.type = 'button';
+        dot.setAttribute('role', 'tab');
+        dot.setAttribute('aria-selected', idx === currentIndex ? 'true' : 'false');
+        dot.setAttribute('aria-label', currentLang === 'hi' ? s.hiTitle : s.enTitle);
+        dot.className = 'min-h-[44px] min-w-[30px] flex items-center justify-center focus-visible:outline focus-visible:outline-3 focus-visible:outline-gold-hairline rounded-full';
+        const inner = document.createElement('span');
+        inner.className = `block rounded-full transition-transform duration-state-change ${s.colorClass} ${idx === currentIndex ? 'w-4 h-4 scale-110 ring-2 ring-offset-2 ring-gold-hairline' : 'w-3 h-3 opacity-55'}`;
+        dot.appendChild(inner);
+        dot.addEventListener('click', () => {
+          currentIndex = idx;
+          renderStage();
+        });
+        dotsContainer.appendChild(dot);
+      });
+    }
+
+    function renderGrid() {
+      servicesGrid.innerHTML = '';
+      SERVICES.forEach((s, idx) => {
+        const opensDestination = ['emergency', 'ration', 'bank', 'railway', 'voter'].includes(s.id);
+        const card = document.createElement(opensDestination ? 'a' : 'button');
+        if (opensDestination) {
+          card.href = s.id === 'emergency'
+            ? '/helplines'
+            : s.id === 'ration'
+              ? '/ration'
+              : s.id === 'bank'
+                ? '/bank'
+                : s.id === 'railway'
+                  ? '/railway'
+                  : '/voter';
+        } else {
+          card.type = 'button';
+        }
+        card.style.background = s.washStyle;
+        const spanClass = s.featured ? 'col-span-2' : 'col-span-1';
+        card.className = `${spanClass} h-full text-left text-light-on-surface rounded-xl p-gutter-xl border ${s.featured ? 'border-gold-hairline shadow-md' : 'border-gold-hairline/40 shadow-sm'} flex flex-col gap-gutter-sm hover:-translate-y-1 hover:shadow-lg focus-visible:outline focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-light-primary transition-transform duration-card-lift ease-card-lift ${opensDestination ? 'no-underline' : ''}`;
+        card.innerHTML = `
+          <span class="w-16 h-16 rounded-lg ${s.colorClass} text-on-emergency flex items-center justify-center shrink-0 glossy-orb" aria-hidden="true">
+            ${s.svg}
+          </span>
+          <span class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">${currentLang === 'hi' ? s.hiTitle : s.enTitle}</span>
+          <span class="font-body text-body-md text-light-on-surface-muted" data-design-text-token="body-md">${currentLang === 'hi' ? s.hiDesc : s.enDesc}</span>
+        `;
+        card.addEventListener('click', () => {
+          if (opensDestination) return;
+          currentIndex = idx;
+          renderStage();
+          openServiceWithBurst(s);
+        });
+        servicesGrid.appendChild(card);
+      });
+    }
+
+    function openServiceModal(service) {
+      document.getElementById('modal-service-badge').className = `w-12 h-12 rounded-md flex items-center justify-center text-on-emergency shrink-0 glossy-orb ${service.colorClass}`;
+      document.getElementById('modal-service-badge').innerHTML = service.svg;
+      document.getElementById('modal-service-title').textContent = currentLang === 'hi' ? service.hiTitle : service.enTitle;
+      document.getElementById('modal-service-desc').textContent = currentLang === 'hi' ? service.hiDesc : service.enDesc;
+
+      const listEl = document.getElementById('modal-checklist');
+      listEl.innerHTML = '';
+      const items = currentLang === 'hi' ? service.hiChecklist : service.enChecklist;
+      items.forEach((txt) => {
+        const li = document.createElement('li');
+        li.className = 'flex items-start gap-gutter-xs';
+        li.innerHTML = `<span class="material-symbols-outlined text-light-primary dark:text-dark-primary shrink-0 mt-0.5" aria-hidden="true">check_circle</span><span>${txt}</span>`;
+        listEl.appendChild(li);
+      });
+
+      document.getElementById('modal-source').textContent = currentLang === 'hi' ? service.hiSource : service.enSource;
+      document.getElementById('modal-action-text').textContent = currentLang === 'hi' ? service.hiAction : service.enAction;
+      document.getElementById('modal-action-link').href =
+        service.id === 'rti'
+          ? '/rti'
+          : service.id === 'voter'
+            ? '/voter'
+            : '#action';
+      serviceModal.showModal();
+    }
+
+    function openServiceWithBurst(service) {
+      if (service.id === 'emergency') {
+        window.location.assign('/helplines');
+        return;
+      }
+      if (service.id === 'ration') {
+        window.location.assign('/ration');
+        return;
+      }
+      if (service.id === 'bank') {
+        window.location.assign('/bank');
+        return;
+      }
+      if (service.id === 'railway') {
+        window.location.assign('/railway');
+        return;
+      }
+      if (service.id === 'voter') {
+        window.location.assign('/voter');
+        return;
+      }
+      const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if (reducedMotion) {
+        openServiceModal(service);
+        return;
+      }
+      burstOverlay.style.backgroundColor = service.hex;
+      burstOverlay.classList.add('is-active');
+      setTimeout(() => {
+        openServiceModal(service);
+        setTimeout(() => burstOverlay.classList.remove('is-active'), 160);
+      }, 220);
+    }
+
+    function setLanguage(lang) {
+      currentLang = lang;
+      document.documentElement.lang = lang;
+      const dict = I18N[lang];
+      document.querySelectorAll('[data-i18n]').forEach((el) => {
+        const key = el.getAttribute('data-i18n');
+        if (dict[key]) el.textContent = dict[key];
+      });
+      document.getElementById('lang-label').textContent = dict.langBtn;
+      renderStage();
+      renderGrid();
+    }
+
+    document.getElementById('carousel-prev').addEventListener('click', () => {
+      currentIndex = mod(currentIndex - 1, SERVICES.length);
+      renderStage();
+    });
+    document.getElementById('carousel-next').addEventListener('click', () => {
+      currentIndex = mod(currentIndex + 1, SERVICES.length);
+      renderStage();
+    });
+
+    stageCenterBtn.addEventListener('click', () => openServiceWithBurst(SERVICES[currentIndex]));
+    document.getElementById('hero-open-btn').addEventListener('click', () => openServiceWithBurst(SERVICES[currentIndex]));
+
+    document.querySelectorAll('.quick-action-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const id = btn.getAttribute('data-service-id');
+        const idx = SERVICES.findIndex((s) => s.id === id);
+        if (idx >= 0) {
+          currentIndex = idx;
+          renderStage();
+          openServiceWithBurst(SERVICES[idx]);
+        }
+      });
+    });
+
+    document.getElementById('modal-close-btn').addEventListener('click', () => serviceModal.close());
+    document.getElementById('modal-dismiss-btn').addEventListener('click', () => serviceModal.close());
+
+    document.getElementById('lang-toggle').addEventListener('click', () => {
+      setLanguage(currentLang === 'hi' ? 'en' : 'hi');
+    });
+
+    document.getElementById('theme-toggle').addEventListener('click', () => {
+      const isDark = document.documentElement.classList.toggle('dark');
+      document.getElementById('theme-icon').textContent = isDark ? 'light_mode' : 'dark_mode';
+    });
+
+    renderStage();
+    renderGrid();
+  </script>
+
+
+</body></html>
